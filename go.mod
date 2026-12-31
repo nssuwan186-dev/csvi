@@ -1,6 +1,6 @@
 module github.com/hymkor/csvi
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/hymkor/struct2flag v0.0.3
@@ -11,7 +11,7 @@ require (
 	github.com/nyaosorg/go-readline-skk v0.6.1
 	github.com/nyaosorg/go-ttyadapter v0.2.0
 	github.com/nyaosorg/go-windows-mbcs v0.4.4
-	golang.org/x/text v0.22.0
+	golang.org/x/text v0.39.0
 )
 
 require (
